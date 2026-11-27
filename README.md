@@ -66,6 +66,7 @@ O projeto inclui:
 - Publicação do aplicativo na Google Play Store.
 
 [Ver projeto no GitHub](https://github.com/cristianocezarin/smart-home-ccp-automation)
+[Aplicativo na Google Play Store](https://play.google.com/store/apps/details?id=appinventor.ai_cristiano_cta_pr.MasterAPP_ESP32_S)
 
 ## Atualmente estudando
 
