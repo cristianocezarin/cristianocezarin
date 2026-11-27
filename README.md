@@ -18,8 +18,6 @@ Atualmente estou direcionando minha carreira para o desenvolvimento de software,
 [![CS50 Python](https://img.shields.io/badge/Harvard-CS50%20Python-A41034?style=for-the-badge&logo=harvard&logoColor=white)](https://cs50.harvard.edu/certificates/57f239f7-d1a4-469f-b601-9bbbe77a7f2b)
 
 [![Cisco Cybersecurity](https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/fef3bed6-bab4-42b0-985b-8a5db459f9fa)
-//- [CS50’s Introduction to Programming with Python](https://cs50.harvard.edu/certificates/57f239f7-d1a4-469f-b601-9bbbe77a7f2b) — //Harvard University, 2026
-//- [Introduction to Cybersecurity](https://www.credly.com/badges/fef3bed6-bab4-42b0-985b-8a5db459f9fa) — Cisco Networking Academy, 2026
 
 ## Competências técnicas
 
@@ -78,6 +76,16 @@ O projeto inclui:
 - Banco de dados
 - Segurança da informação
 - Boas práticas de desenvolvimento de software
+
+## Tecnologias e ferramentas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## Contato
 
