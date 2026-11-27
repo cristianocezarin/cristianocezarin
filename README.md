@@ -65,9 +65,7 @@ O projeto inclui:
 - Controle local sem dependência de servidores em nuvem.
 - Publicação do aplicativo na Google Play Store.
 
-[![Código-fonte no GitHub](https://img.shields.io/badge/Código--fonte-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cristianocezarin/smart-home-ccp-automation)
-
-[![Disponível no Google Play](https://img.shields.io/badge/Disponível%20no-Google%20Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=appinventor.ai_cristiano_cta_pr.MasterAPP_ESP32_S)
+[![Código-fonte no GitHub](https://img.shields.io/badge/Código--fonte-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cristianocezarin/smart-home-ccp-automation) [![Disponível no Google Play](https://img.shields.io/badge/Disponível%20no-Google%20Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=appinventor.ai_cristiano_cta_pr.MasterAPP_ESP32_S)
 
 ## Atualmente estudando
 
