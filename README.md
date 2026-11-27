@@ -15,7 +15,9 @@ Atualmente estou direcionando minha carreira para o desenvolvimento de software,
 
 ## Certificações
 
-[![CS50 Python](https://img.shields.io/badge/Harvard-CS50%20Python-A41034?style=for-the-badge&logo=harvard&logoColor=white)](https://cs50.harvard.edu/certificates/57f239f7-d1a4-469f-b601-9bbbe77a7f2b) [![Cisco Cybersecurity](https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/fef3bed6-bab4-42b0-985b-8a5db459f9fa)
+[![CS50 Python](https://img.shields.io/badge/Harvard-CS50%20Python-A41034?style=for-the-badge&logo=harvard&logoColor=white)](https://cs50.harvard.edu/certificates/57f239f7-d1a4-469f-b601-9bbbe77a7f2b) 
+
+[![Cisco Cybersecurity](https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/fef3bed6-bab4-42b0-985b-8a5db459f9fa)
 
 ## Competências técnicas
 
