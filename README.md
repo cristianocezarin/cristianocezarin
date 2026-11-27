@@ -12,11 +12,14 @@ Atualmente estou direcionando minha carreira para o desenvolvimento de software,
 - Desenvolvedor do projeto CCP Automation.
 - Interesse em oportunidades de estágio ou posição júnior em Desenvolvimento de Software.
 - Atualmente estudando Python, desenvolvimento back-end e boas práticas de programação.
-
+//## Certificações
 ## Certificações
 
-- [CS50’s Introduction to Programming with Python](https://cs50.harvard.edu/certificates/57f239f7-d1a4-469f-b601-9bbbe77a7f2b) — Harvard University, 2026
-- [Introduction to Cybersecurity](https://www.credly.com/badges/fef3bed6-bab4-42b0-985b-8a5db459f9fa) — Cisco Networking Academy, 2026
+[![CS50 Python](https://img.shields.io/badge/Harvard-CS50%20Python-A41034?style=for-the-badge&logo=harvard&logoColor=white)](https://cs50.harvard.edu/certificates/57f239f7-d1a4-469f-b601-9bbbe77a7f2b)
+
+[![Cisco Cybersecurity](https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/fef3bed6-bab4-42b0-985b-8a5db459f9fa)
+//- [CS50’s Introduction to Programming with Python](https://cs50.harvard.edu/certificates/57f239f7-d1a4-469f-b601-9bbbe77a7f2b) — //Harvard University, 2026
+//- [Introduction to Cybersecurity](https://www.credly.com/badges/fef3bed6-bab4-42b0-985b-8a5db459f9fa) — Cisco Networking Academy, 2026
 
 ## Competências técnicas
 
