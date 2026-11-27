@@ -12,7 +12,7 @@ Atualmente estou direcionando minha carreira para o desenvolvimento de software,
 - Desenvolvedor do projeto CCP Automation.
 - Interesse em oportunidades de estágio ou posição júnior em Desenvolvimento de Software.
 - Atualmente estudando Python, desenvolvimento back-end e boas práticas de programação.
-//## Certificações
+
 ## Certificações
 
 [![CS50 Python](https://img.shields.io/badge/Harvard-CS50%20Python-A41034?style=for-the-badge&logo=harvard&logoColor=white)](https://cs50.harvard.edu/certificates/57f239f7-d1a4-469f-b601-9bbbe77a7f2b)
