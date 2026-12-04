@@ -16,10 +16,13 @@ Atualmente estou direcionando minha carreira para o desenvolvimento de software,
 ## Certificações
 
 [![CS50 Python](https://img.shields.io/badge/Harvard-CS50%20Python-A41034?style=for-the-badge&logo=harvard&logoColor=white)](https://cs50.harvard.edu/certificates/57f239f7-d1a4-469f-b601-9bbbe77a7f2b) 
+- **CS50’s Introduction to Programming with Python** — Harvard University
 
 [![Cisco Cybersecurity](https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/fef3bed6-bab4-42b0-985b-8a5db459f9fa)
+- **Introduction to Cybersecurity** — Cisco Networking Academy
 
 [![Fortinet NSE 1](https://img.shields.io/badge/Fortinet-NSE%201%20Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/badges/aea370b8-e432-459c-aea4-b5ff4a084da3/public_url)
+- **Fortinet NSE 1 Certified in Cybersecurity** — Fortinet
 
 
 
