@@ -27,8 +27,6 @@ Atualmente estou direcionando minha carreira para o desenvolvimento de software,
 [![IBM Cybersecurity](https://img.shields.io/badge/IBM-Cybersecurity%20Fundamentals-052FAD?style=for-the-badge&logo=ibm&logoColor=white)](https://www.credly.com/badges/ef075e03-8d4a-4845-b4dc-05d4e2095552/public_url)
 - **Cybersecurity Fundamentals** — IBM SkillsBuild
 
-
-
 ## Competências técnicas
 
 ### Programação e desenvolvimento
