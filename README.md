@@ -1,4 +1,4 @@
-# Olá, eu sou o Cristiano Cezarino Pereira
+# Cristiano Cezarino Pereira
 
 Sou estudante de Engenharia de Software e profissional com mais de 15 anos de experiência em infraestrutura de telecomunicações, automação e eletrônica.
 
